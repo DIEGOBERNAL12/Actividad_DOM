@@ -10,7 +10,7 @@ caja3.style.color = "white";
 const cajasEstilos = document.querySelectorAll('#estilos .caja');
 
 cajasEstilos.forEach((cajas, index) =>{
-    cajas.style.border = "10px solid black";
+    cajas.style.border = "5px solid black";
 })
 
 // Manipulacion de clases

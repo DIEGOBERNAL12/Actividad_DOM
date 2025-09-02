@@ -14,7 +14,7 @@ const cajas = document.querySelectorAll('.caja-contenidos');
 
 cajas.forEach((caja, index) => {
     caja.textContent = 'Caja multiple numero' + index;
-    caja.style.color = "red";
-    caja.style.fontSize = "30px";
+    caja.style.color = "gray";
+    caja.style.fontSize = "20px";
     caja.style.textAlign = "right";
 });
